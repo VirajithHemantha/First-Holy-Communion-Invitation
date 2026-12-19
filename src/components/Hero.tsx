@@ -103,11 +103,11 @@ export default function Hero({ onNext }: { onNext: () => void }) {
             <span className="font-display text-[9px] sm:text-xs uppercase tracking-[0.35em] text-stone-300">{EVENT.weekday}</span>
           </div>
           <div className="px-4 sm:px-7">
-            <span className="font-deco font-bold text-5xl sm:text-7xl leading-none text-gold-gradient">19</span>
+            <span className="font-deco font-bold text-5xl sm:text-7xl leading-none text-gold-gradient">10</span>
           </div>
           <div className="flex flex-col justify-center px-3 sm:px-6 border-l border-gold-500/40 text-left">
-            <span className="font-display text-[9px] sm:text-xs uppercase tracking-[0.35em] text-stone-300">December</span>
-            <span className="font-display text-[9px] sm:text-xs uppercase tracking-[0.35em] text-gold-400 mt-1">2026</span>
+            <span className="font-display text-[9px] sm:text-xs uppercase tracking-[0.35em] text-stone-300">January</span>
+            <span className="font-display text-[9px] sm:text-xs uppercase tracking-[0.35em] text-gold-400 mt-1">2027</span>
           </div>
         </motion.div>
         <p className="mt-5 font-display text-[10px] sm:text-xs uppercase tracking-[0.3em] text-gold-300/90">3.00 p.m. onwards</p>

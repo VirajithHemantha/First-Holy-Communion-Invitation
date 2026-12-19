@@ -71,7 +71,7 @@ export default function App() {
               <p className="mt-2 font-display text-[10px] uppercase tracking-[0.4em] text-gold-400/80">Psalm 33:3</p>
               <div className="mt-8 pt-6 border-t border-gold-500/10 max-w-xs mx-auto">
                 <p className="font-display text-[10px] uppercase tracking-[0.3em] text-stone-500">
-                  Domus Crescendi · Talent Show 2026
+                  Domus Crescendi · Talent Show 2027
                 </p>
                 <p className="text-gold-400/80 text-xs mt-2 font-sans tracking-wider">
                   Want an invitation like this? Create yours with{' '}

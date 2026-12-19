@@ -107,7 +107,7 @@ export default function ShowcasePainting() {
         <span className="absolute left-2 top-1/2 -translate-y-1/2 h-1.5 w-1.5 rounded-full bg-gold-800/70" />
         <span className="absolute right-2 top-1/2 -translate-y-1/2 h-1.5 w-1.5 rounded-full bg-gold-800/70" />
         <p className="font-display text-[11px] sm:text-sm font-semibold uppercase tracking-[0.3em]">Domus Crescendi</p>
-        <p className="font-serif italic text-xs sm:text-sm text-velvet-800/90">where every voice grows · 2026</p>
+        <p className="font-serif italic text-xs sm:text-sm text-velvet-800/90">where every voice grows · 2027</p>
       </motion.div>
     </section>
   );

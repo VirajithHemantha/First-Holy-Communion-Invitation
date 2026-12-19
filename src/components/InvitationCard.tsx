@@ -207,7 +207,7 @@ export default function InvitationCard() {
             </p>
             <div className="relative mt-8 grid grid-cols-3 gap-3 sm:gap-6 border-t border-gold-400/25 pt-6">
               {[
-                { label: 'Date', main: '19 Dec', sub: `${EVENT.weekday} · 2026` },
+                { label: 'Date', main: '10 Jan', sub: `${EVENT.weekday} · 2027` },
                 { label: 'Curtain Up', main: '3.00 pm', sub: 'Onwards' },
                 { label: 'Venue', main: 'Holy Cross', sub: 'Auditorium, Gampaha' },
               ].map((c) => (

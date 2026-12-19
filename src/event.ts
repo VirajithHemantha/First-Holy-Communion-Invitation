@@ -7,11 +7,11 @@ export const EVENT = {
   collegeShort: 'Christ King College',
   motto: 'Light to the World',
   logo: '/ckc-logo.png',
-  // 19 December 2026, 3.00 p.m. Sri Lanka time (UTC+05:30)
-  startsAt: new Date('2026-12-19T15:00:00+05:30'),
-  weekday: 'Saturday',
-  dateLong: '19th December 2026',
-  dateShort: '19 . 12 . 26',
+  // 10 January 2027, 3.00 p.m. Sri Lanka time (UTC+05:30)
+  startsAt: new Date('2027-01-10T15:00:00+05:30'),
+  weekday: 'Sunday',
+  dateLong: '10th January 2027',
+  dateShort: '10 . 01 . 27',
   timeLong: 'from 3.00 p.m. onwards',
   seatedBy: '2.30 p.m.',
   venue: 'Holy Cross College Auditorium',

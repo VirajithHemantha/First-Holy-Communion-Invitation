@@ -120,7 +120,7 @@ export default function Curtain({ onOpen }: CurtainProps) {
           transition={{ duration: 1, delay: 1.6 }}
           className="mt-4 font-display text-xs sm:text-sm uppercase tracking-[0.5em] text-stone-100"
         >
-          {EVENT.kind} · 2026
+          {EVENT.kind} · 2027
         </motion.p>
 
         {guest && (
